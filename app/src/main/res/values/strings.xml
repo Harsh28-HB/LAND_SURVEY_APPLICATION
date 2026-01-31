@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Harshapplication</string>
+    <string name="splash_screen_label">welcome to my application</string>
+</resources>
